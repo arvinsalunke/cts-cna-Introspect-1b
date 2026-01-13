@@ -2,7 +2,7 @@ apiVersion: eksctl.io/v1alpha5
 kind: ClusterConfig
 metadata:
   name: dapr-cluster
-  region: ap-south-1
+  region: us-east-2
 nodeGroups:
   - name: ng-1
     instanceType: t3.medium

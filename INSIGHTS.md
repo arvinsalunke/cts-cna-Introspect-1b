@@ -1,8 +1,3 @@
-Below is a **ready-to-submit “Bedrock-Generated Analysis” section** you can paste directly into your **README.md** or include as a **separate markdown file** (e.g., `bedrock-analysis.md`).
-It is written in **formal, evaluative language**, exactly how instructors expect GenAI-assisted insights to be documented.
-
----
-
 ## 🤖 GenAI-Assisted Analysis using Amazon Bedrock
 
 As part of this Introspect, **Amazon Bedrock** was used to conceptually analyze the microservices architecture, containerization strategy, Kubernetes manifests, and Dapr pub/sub configuration.

@@ -1,9 +1,4 @@
-Below is a **ready-to-submit `README.md`** you can copy **as-is** into your GitHub repo.
-It is written in **clear, academic + industry style**, aligned exactly with your **Introspect 1-B rubric** and assumes **Node.js + Dapr + EKS + SNS/SQS**.
-
----
-
-# Introspect 1-B
+# Introspect 1B
 
 ## GenAI-Driven Pub/Sub Microservices on Amazon EKS using Dapr (Node.js)
 
@@ -31,20 +26,6 @@ This implementation demonstrates how Dapr simplifies **service-to-service commun
 | IaC                     | eksctl, Kubernetes YAML |
 
 ---
-
-## 🏗️ Architecture Overview
-
-![Image](https://docs.dapr.io/images/pubsub-overview-components.png)
-
-![Image](https://docs.dapr.io/images/pubsub-overview-pattern.png)
-
-![Image](https://d2908q01vomqb2.cloudfront.net/ca3512f4dfa95a03169c5a670a4c91a19b3077b4/2024/09/03/Dapr_PubSub_Final.png)
-
-![Image](https://media2.dev.to/dynamic/image/width%3D800%2Cheight%3D%2Cfit%3Dscale-down%2Cgravity%3Dauto%2Cformat%3Dauto/https%3A%2F%2Fdev-to-uploads.s3.amazonaws.com%2Fuploads%2Farticles%2F15zqawh757dds4yhyco3.png)
-
-![Image](https://v1-14.docs.dapr.io/images/overview-standalone.png)
-
-![Image](https://docs.dapr.io/images/service-invocation-overview-example.png)
 
 ### Event Flow
 
@@ -74,8 +55,7 @@ dapr-eks-pubsub/
 │   └── dapr-pubsub.yaml
 ├── eks/
 │   └── eks-cluster.yaml
-├── diagrams/
-│   └── architecture.png
+├── INSIGHTS.md
 └── README.md
 ```
 
@@ -201,18 +181,6 @@ OrderService: Order received and processed
 
 ---
 
-## 🎯 Learning Outcomes
-
-By completing this Introspect, the following skills were achieved:
-
-* Deploying microservices on Amazon EKS
-* Using Dapr sidecars for service communication
-* Implementing pub/sub using AWS SNS/SQS
-* Observing distributed systems via logs and metrics
-* Understanding Kubernetes deployments on AWS
-
----
-
 ## 📸 Evidence & Artifacts
 
 The following artifacts are included:
@@ -220,8 +188,6 @@ The following artifacts are included:
 * Source code and Dockerfiles
 * Kubernetes and Dapr configuration YAMLs
 * EKS cluster configuration
-* Architecture diagram
-* Application logs and screenshots
 
 ---
 
@@ -234,4 +200,4 @@ This assignment demonstrates how **Dapr simplifies cloud-native development** by
 ## 👤 Author
 
 **Arvin Salunke**
-Introspect 1-B – Individual Submission
+Introspect 1B – Individual Submission
